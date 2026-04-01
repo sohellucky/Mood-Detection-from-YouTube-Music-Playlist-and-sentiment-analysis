@@ -1,0 +1,25 @@
+# Core
+streamlit>=1.35.0
+plotly>=5.22.0
+pandas>=2.2.0
+numpy>=1.26.0
+
+# ML
+xgboost>=2.0.3
+scikit-learn>=1.4.0
+
+# Audio
+yt-dlp>=2024.5.1
+librosa>=0.10.2
+soundfile>=0.12.1
+
+# Lyrics / music metadata
+ytmusicapi>=1.7.0
+
+# NLP / Sentiment
+vaderSentiment>=3.3.2
+transformers>=4.41.0
+torch>=2.3.0          # CPU-only: torch>=2.3.0+cpu
+
+# Misc
+tqdm>=4.66.0
